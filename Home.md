@@ -1,5 +1,5 @@
 # ¿Qué es la recursividad en programación?
-La recursividad es la técnica de programación en la que se implementa un algoritmo que se resuelve llamándose a sí mismo. El comportamiento de una función recursiva depende de sus parámetros y es como un resorte que se amplía, hasta una constante K que se llamará tope, y luego vuelve a su estado original, realizando un proceso en las dos acciones. Conocer qué es la recursividad y cómo utilizarla es bastante útil para el programador en su que hacer para solucionar problemas por medio de algoritmo
+La recursividad es la técnica de programación en la que se implementa un algoritmo que se resuelve llamándose a sí mismo. El comportamiento de una función recursiva depende de sus parámetros y es como un resorte que se amplía, hasta una constante K que se llamará tope, y luego vuelve a su estado original, realizando un proceso en las dos acciones. Conocer qué es la recursividad y cómo utilizarla es bastante útil para el programador en su que hacer para solucionar problemas por medio de algoritmo.
 
 Cuando creamos un método recursivo debemos tener en cuenta que este tiene que terminar por lo que dentro del método debemos asegurarnos de que no se está llamando a si mismo todo el rato, Lo que quiere decir que el ciclo es finito.
 
