@@ -6,3 +6,18 @@ La recursividad es un concepto que se indica cuando un método se llama a si mis
 Conocer qué es la recursividad y cómo utilizarla es bastante útil para el programador en su que hacer para solucionar problemas por medio de algoritmos, eficientes, eficaces, de fácil mantenimiento y entendimiento.
 
 En la cotidianidad existe un caso que permite interpretar a la recursividad y hasta dónde se puede llegar con ella: es el de las muñecas Matrushka.
+
+Son esenciales para el programador las siguientes preguntas:
+
+¿Qué es recursividad y como se aplica?
+¿Cuál es técnica divide y vencerás?
+¿Cuándo utilizar la recursividad?
+¿Cuándo no usar la recursividad?
+¿Cuáles son los problemas que se puede incurrir al utilizar algoritmos recursivos?
+
+![image](https://github.com/user-attachments/assets/0ca73e41-f172-4b41-85cd-d632cbb640f9)
+
+Referencias:
+Universidad Militar Nueva Granada. (s.f.). Estructura de datos - Unidad 2. http://virtual.umng.edu.co/distancia/ecosistema/odin/odin_desktop.php?path=Li4vb3Zhcy9pbmdlbmllcmlhX2luZm9ybWF0aWNhL2VzdHJ1Y3R1cmFfZGVfZGF0b3MvdW5pZGFkXzIv
+
+Netmentor (24 de Agosto de 2019) Recursividad en programación. https://www.netmentor.es/entrada/Recursividad-programacion
